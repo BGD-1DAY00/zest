@@ -1,0 +1,32 @@
+{
+  "name": "@zest/mobile",
+  "version": "0.0.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "dev": "expo start",
+    "ios": "expo start --ios",
+    "android": "expo start --android",
+    "web": "expo start --web",
+    "build": "eas build",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "lint": "bash ../../scripts/lint-guards.sh",
+    "test": "bash ../../scripts/test-or-skip.sh"
+  },
+  "dependencies": {
+    "@sentry/react-native": "~7.11.0",
+    "@zest/convex": "workspace:*",
+    "convex": "^1.17.0",
+    "expo": "^56.0.9",
+    "expo-constants": "~56.0.17",
+    "expo-insights": "~56.0.16",
+    "expo-status-bar": "~56.0.4",
+    "posthog-react-native": "4.46.18",
+    "react": "19.2.3",
+    "react-native": "0.85.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "~6.0.3"
+  }
+}

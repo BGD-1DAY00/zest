@@ -1,0 +1,54 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "@zest/convex",
+  "projectType": "library",
+  "sourceRoot": "packages/convex/convex",
+  "targets": {
+    "dev": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "convex dev --env-file .env",
+        "cwd": "packages/convex"
+      }
+    },
+    "deploy": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "convex deploy --env-file .env",
+        "cwd": "packages/convex"
+      }
+    },
+    "codegen": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "convex codegen",
+        "cwd": "packages/convex"
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc --noEmit",
+        "cwd": "packages/convex"
+      },
+      "cache": true
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "bash ../../scripts/lint-guards.sh",
+        "cwd": "packages/convex"
+      },
+      "cache": true
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "bash ../../scripts/test-or-skip.sh",
+        "cwd": "packages/convex"
+      },
+      "cache": true
+    }
+  },
+  "tags": ["type:lib", "platform:backend"]
+}

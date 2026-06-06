@@ -1,0 +1,56 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "@zest/web",
+  "projectType": "application",
+  "sourceRoot": "apps/zest-web/src",
+  "targets": {
+    "dev": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "vite --host 0.0.0.0",
+        "cwd": "apps/zest-web"
+      }
+    },
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "bun run build",
+        "cwd": "apps/zest-web"
+      },
+      "cache": true,
+      "outputs": ["{projectRoot}/dist"]
+    },
+    "preview": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "vite preview --host 0.0.0.0",
+        "cwd": "apps/zest-web"
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc --noEmit -p tsconfig.json",
+        "cwd": "apps/zest-web"
+      },
+      "cache": true
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "bash ../../scripts/lint-guards.sh",
+        "cwd": "apps/zest-web"
+      },
+      "cache": true
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "bash ../../scripts/test-or-skip.sh",
+        "cwd": "apps/zest-web"
+      },
+      "cache": true
+    }
+  },
+  "tags": ["type:app", "platform:web"]
+}

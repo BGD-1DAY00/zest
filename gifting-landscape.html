@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gifting Landscape — Competitive Take</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      color: #1a1a1a;
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h1 {
+      font-size: 1.6rem;
+      margin-bottom: 4px;
+    }
+    p.sub {
+      color: #666;
+      margin-top: 0;
+      margin-bottom: 16px;
+      font-size: 0.95rem;
+    }
+    .zeitgeist {
+      background: #eef7ee;
+      border-left: 4px solid #2e7d32;
+      padding: 12px 16px;
+      margin: 0 0 28px;
+      font-size: 1.05rem;
+      border-radius: 0 4px 4px 0;
+    }
+    .zeitgeist .small {
+      display: block;
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #2e7d32;
+      margin-bottom: 4px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      border: 1px solid #333;
+    }
+    th, td {
+      border: 1px solid #333;
+      text-align: left;
+      padding: 10px 12px;
+      vertical-align: top;
+    }
+    thead th {
+      background: #f2f2f2;
+    }
+    tbody tr:nth-child(even) {
+      background: #fafafa;
+    }
+    tr.zest {
+      background: #eef7ee !important;
+    }
+    td .company {
+      font-weight: 700;
+    }
+    td.zest-vision ul {
+      margin: 8px 0 0;
+      padding-left: 18px;
+    }
+    td.zest-vision li {
+      margin-bottom: 6px;
+    }
+    td.zest-vision .label {
+      font-weight: 600;
+    }
+    td.zest-vision .corp {
+      display: block;
+      margin-top: 10px;
+      font-style: italic;
+      color: #444;
+    }
+    section.vision {
+      margin-top: 48px;
+      padding-top: 28px;
+      border-top: 2px solid #333;
+    }
+    section.vision h2 {
+      font-size: 1.4rem;
+      margin-bottom: 4px;
+    }
+    section.vision .lede {
+      color: #444;
+      margin-top: 0;
+      margin-bottom: 24px;
+    }
+    .lanes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .lane {
+      border: 1px solid #333;
+      border-radius: 4px;
+      padding: 14px 16px;
+      background: #fafafa;
+    }
+    .lane h3 {
+      font-size: 1rem;
+      margin: 0 0 8px;
+    }
+    .lane .tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 6px;
+    }
+    .lane p { margin: 0; font-size: 0.92rem; }
+    .lane ul { margin: 8px 0 0; padding-left: 18px; font-size: 0.92rem; }
+    .lane li { margin-bottom: 4px; }
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .ai-badge {
+      display: inline-block;
+      background: #2e7d32;
+      color: #fff;
+      font-size: 0.7rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .lane .eg {
+      display: block;
+      margin-top: 8px;
+      font-size: 0.85rem;
+      color: #2e7d32;
+      font-style: italic;
+    }
+    .corporate {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border: 1px dashed #333;
+      border-radius: 4px;
+      font-size: 0.92rem;
+    }
+    .corporate strong { display: block; margin-bottom: 4px; }
+    @media (max-width: 640px) {
+      body { margin: 20px auto; }
+      th, td { padding: 8px; font-size: 0.9rem; }
+      .lanes { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Gifting Landscape</h1>
+  <p class="sub">Competitors, what they do, and where they fall short — my honest take.</p>
+
+  <p class="zeitgeist">
+    <span class="small">the cultural zeitgeist</span>
+    when you think gift, we think <strong>Zest</strong>.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>company</th>
+        <th>what they do</th>
+        <th>where it falls short (my honest take)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="company">goody</span></td>
+        <td>mobile-first, address-free consumer gifting. pick from curated brands, send via text, recipient enters their own address.</td>
+        <td>honestly it sucks. you gotta log in just to look around, and the items aren't indexed to a provider or source i actually trust. i can't go "oh ok that's a real, trustworthy place i recognize." no anchor.</td>
+      </tr>
+      <tr>
+        <td><span class="company">gesture</span></td>
+        <td>fast social sends, only need a phone number or email. curated catalog (wine, flowers, treats).</td>
+        <td>the ui/ux looks terrible. it's hard to process and i don't even know what i'm there for or what i'm supposed to be doing.</td>
+      </tr>
+      <tr>
+        <td><span class="company">snappy</span></td>
+        <td>budget-based "collections," recipient picks the item. strong group / employee gifting.</td>
+        <td>seems corporate-focused, which is the opening. if zest just wins the <em>consumer</em> side, you win the cultural zeitgeist, and from there you can take them on corporate too, as long as the selection's comparable. beatable.</td>
+      </tr>
+      <tr>
+        <td><span class="company">sugarwish</span></td>
+        <td>recipient-choice for consumables (candy, cookies, coffee). handles multi-address.</td>
+        <td>feels like a gift-basket thing. i'm sure it's great for somebody, but it's not the all-encompassing gifting solution someone would actually want to build. narrow.</td>
+      </tr>
+      <tr>
+        <td><span class="company">knack</span></td>
+        <td>build a custom multi-maker gift box, multi-ship at checkout.</td>
+        <td>small artisan supply only. no enterprise layer, no intent / agentic front end.</td>
+      </tr>
+      <tr>
+        <td><span class="company">sendoso / giftsenda</span></td>
+        <td>b2b dashboards for dispatching gifts at scale to many addresses.</td>
+        <td>again, really ui/ux poor from what i can see. maybe the integrations are great under the hood, but as an <em>experience</em> nothing about it stands out.</td>
+      </tr>
+      <tr>
+        <td><span class="company">runa / tremendous / tango</span></td>
+        <td>the backend rewards / fulfillment api (2,000+ brands, gift cards, payouts).</td>
+        <td>pure plumbing. no consumer app, no intent layer, no checkout experience, they're a supplier, not the thing people actually touch.</td>
+      </tr>
+      <tr class="zest">
+        <td><span class="company">zest (today)</span></td>
+        <td>sits inside the brand's own shopify checkout. storefronts + concierge (corporate), gift notes + multiship (consumer). clean first-party data.</td>
+        <td>hasn't unified consumer + corporate into one app yet, and hasn't put an intent / api front end across all of gifting. that's the whitespace — see <strong>what 2.0 needs to do</strong>, below.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <section class="vision">
+    <h2>What 2.0 needs to do</h2>
+    <p class="lede">A gifting layer on top of real retail inventory — Instacart-style. Three supply lanes feeding one gifting experience.</p>
+
+    <div class="lanes">
+      <div class="lane">
+        <span class="tag">Lane 1 · Retail partners</span>
+        <h3>Sam's Club, and the like</h3>
+        <p>Ingest their catalog and flag certain SKUs as <em>giftable</em>. Fulfillment splits a few ways: the retailer ships it, it routes through your own packaging warehouse to get the gift presentation, or it just goes out as the raw product.</p>
+      </div>
+
+      <div class="lane">
+        <span class="tag">Lane 2 · Prepackaged providers</span>
+        <h3>Already gift-ready</h3>
+        <p>Gift providers that arrive prepackaged self-fulfill end to end. Zero ops lift for you — a clean win-win.</p>
+      </div>
+
+      <div class="lane">
+        <span class="tag">Lane 3 · The value-add node</span>
+        <h3>Your stationary warehouse</h3>
+        <p>The node that turns "a product" into "a gift" — the presentation step raw retail inventory can't do on its own.</p>
+      </div>
+    </div>
+
+    <div class="corporate">
+      <strong>Corporate: same engine, different recommendations</strong>
+      Identical supply model and fulfillment, just a tuned catalog — leaning toward experiences (e.g. sports games) on top of physical goods.
+    </div>
+  </section>
+
+  <section class="vision ai">
+    <span class="ai-badge">★ ideal AI feature</span>
+    <h2>The AI layer — an intent-driven gifting agent</h2>
+    <p class="lede">The dream front end: describe a person and a budget in plain language, and an AI agent does the rest — from a one-time basket to fully hands-off, year-round gifting.</p>
+
+    <div class="flow">
+      <div class="lane">
+        <span class="tag">Step 1 · Profile</span>
+        <h3>Describe the person + set a budget</h3>
+        <p>Tell Zest who they are — relationship, interests, the occasion — and a price ceiling.</p>
+        <span class="eg">"Kyle — brother, into cycling &amp; hot sauce, ~$75."</span>
+      </div>
+
+      <div class="lane">
+        <span class="tag">Step 2 · Recommend</span>
+        <h3>Get basket recommendations</h3>
+        <p>Zest returns a set of curated gift baskets matched to the profile and the budget. Pick one, tweak it, or shuffle for more.</p>
+      </div>
+
+      <div class="lane">
+        <span class="tag">Step 3 · Remind</span>
+        <h3>Birthday &amp; date reminders</h3>
+        <p>Save key dates once. Zest nudges you ahead of time and lines up recommendations leading into the day.</p>
+        <span class="eg">"Kyle's birthday is 10 days away — here are 3 baskets."</span>
+      </div>
+
+      <div class="lane">
+        <span class="tag">Step 4 · Automate</span>
+        <h3>Fully automated gifting</h3>
+        <p>Signed-up users can go hands-off: Zest picks, packages, and ships the gift on the day, on its own. Set it once, never miss a date.</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

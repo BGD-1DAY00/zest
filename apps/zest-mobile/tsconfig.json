@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "jsx": "react-jsx",
+    "ignoreDeprecations": "6.0",
+    "types": ["react", "react-native"],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@zest/convex": ["../../packages/convex/convex/_generated/api"],
+      "@zest/convex/*": ["../../packages/convex/convex/*"]
+    },
+    "noEmit": true
+  },
+  "include": ["App.tsx", "index.ts", "app.config.ts", "src/**/*.ts", "src/**/*.tsx"],
+  "exclude": ["node_modules"]
+}
